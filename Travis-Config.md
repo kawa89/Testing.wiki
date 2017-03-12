@@ -2,7 +2,7 @@
 
 [LINK sprawdzanie poprawności .travis.yml](http://lint.travis-ci.org)
 
-### 1. Podstawowy .travis.yml
+### 1. Podstawowy .travis.yml - wykorzystaj branch all_unit_tests
 ```
 language: android
 sudo: true
@@ -27,7 +27,7 @@ before_install:
   - echo -e "\n84831b9409646a918e30573bab4c9c91346d8abd" > "$ANDROID_HOME/licenses/android-sdk-preview-license"
 ```
 
-### 2. Własny skrypt shell'owy
+### 2. Własny skrypt shell'owy - wykorzystaj branch all_unit_tests
 ```
 language: android
 sudo: true
@@ -68,7 +68,7 @@ echo "Building started"
 ./gradlew clean assembleDebug
 ```
 
-### 3. Wszystkie testy - może być problem z Espresso - Zadanie7MainActivityLifecycle
+### 3. Wszystkie testy - może być problem z Espresso - Zadanie7MainActivityLifecycle; wykorzystaj branch all_tests
 
 .travis.yml
 ```
