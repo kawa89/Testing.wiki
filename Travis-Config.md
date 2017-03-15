@@ -138,3 +138,25 @@ fi
 echo "Build started"
 ./gradlew clean assembleDebug
 ```
+
+# Dodatkowo mamy dostęp do zmiennych środowiskowych
+
+[LINK zmienne środowiskowe Travis-CI](https://docs.travis-ci.com/user/environment-variables/)
+
+Przykłady zmiennych:
+* TRAVIS_BRANCH
+* TRAVIS_BUILD_NUMBER
+* TRAVIS_COMMIT
+* TRAVIS_COMMIT_MESSAGE
+* TRAVIS_COMMIT_RANGE
+
+
+w test.sh możemy sprawdzić np. na jaką branch budujemy -
+```
+if [ "${TRAVIS_BRANCH}" = "develop" ]; then
+  echo "Build develop branch!"
+  ./gradlew clean assembleDebug
+elif [ "${TRAVIS_BRANCH}" = "master" ]; then
+  echo "Build Master branch!"
+fi
+```
