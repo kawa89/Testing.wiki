@@ -17,7 +17,7 @@ android:
 jdk: oraclejdk8
 os:
   - linux
-before_install:
+before_script:
   - chmod +x gradlew
 script:
   - ./gradlew assembleDebug --stacktrace
